@@ -1,0 +1,12 @@
+# Private skills
+skills/private/
+
+# Editor/OS
+.DS_Store
+*.swp
+*.swo
+
+# Secrets (should be in ~/.config/skills/)
+*.json (with secrets)
+*credentials*
+*secret*
