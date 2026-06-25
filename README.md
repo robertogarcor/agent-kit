@@ -27,6 +27,9 @@ Google Workspace CLI integration for Gmail, Calendar, Drive, Contacts, Sheets, a
 ### [livekit-agents](./skills/livekit-agents/)
 Opinionated guidance for building voice AI agents with LiveKit Cloud and the Agents SDK.
 
+### [crewai](./skills/crewai/)
+CrewAI framework guidance for building multi-agent AI systems — covers agent design, task configuration, project scaffolding, and Flows.
+
 ## Conventions
 
 - Skills live at `skills/<name>/SKILL.md` and may include `scripts/`, `references/`, `examples/`, `assets/`
